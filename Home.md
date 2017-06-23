@@ -1,6 +1,6 @@
 This short tutorial assumes that 
 
-1. You have cloned this repository in /Users/asanchez/Documents/workspace/rdf4j
+1. You have cloned this repository in a path like /Users/asanchez/Documents/workspace/rdf4j
 2. You have imported the folder /Users/asanchez/Documents/workspace/rdf4j as Eclipse project
 3. You know Maven, the software project management
 
