@@ -11,9 +11,9 @@ These are the commands (you should replace it by your own path)
 
 `mvn install:install-file -Dfile=/Users/asanchez/Trash/virtuoso_driver/rdf4j_provider/virt_rdf4j.jar -DgroupId=virtjdbc -DartifactId=virt_rdf4j -Dversion=4.0 -Dpackaging=jar`
 
-The files to install can be downloaded from [virtjdbc4_2.jar](https://bitbucket.org/asanchez75/rdf4j/downloads/virtjdbc4_2.jar) and 
+The files to install can be downloaded from [virtjdbc4_2.jar](https://bitbucket.org/asanchez75/rdf4j/downloads/virtjdbc4_2.jar) and [virt_rdf4j.jar](https://bitbucket.org/asanchez75/rdf4j/downloads/virt_rdf4j.jar)
 
-Next, go to [virt_rdf4j.jar](https://bitbucket.org/asanchez75/rdf4j/downloads/virt_rdf4j.jar)the folder /Users/asanchez/Documents/workspace/rdf4j where you have cloned this repository and run this command
+Next, go to the folder /Users/asanchez/Documents/workspace/rdf4j where you have cloned this repository and run this command
 
 `mvn clean package`
 
