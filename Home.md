@@ -1,8 +1,8 @@
 This short tutorial assumes that 
 
-a) You have cloned this repository in /Users/asanchez/Documents/workspace/rdf4j
-b) You have imported the folder /Users/asanchez/Documents/workspace/rdf4j as Eclipse project
-c) You know Maven, the software project management
+1. You have cloned this repository in /Users/asanchez/Documents/workspace/rdf4j
+2. You have imported the folder /Users/asanchez/Documents/workspace/rdf4j as Eclipse project
+3. You know Maven, the software project management
 
 Before to compile the source code, the following libraries must be added to your local Maven repository.
 These are the commands (you should replace it by your own path)
