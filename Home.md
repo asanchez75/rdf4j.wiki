@@ -1,6 +1,6 @@
 This short tutorial assumes that 
 
-1. You have cloned this repository in a path like /Users/asanchez/Documents/workspace/rdf4j
+1. You have cloned this repository and switched to the branch virtuoso-7.2.4.2 in a path like /Users/asanchez/Documents/workspace/rdf4j
 2. You have imported the folder /Users/asanchez/Documents/workspace/rdf4j as Eclipse project
 3. You know Maven, the software project management
 
